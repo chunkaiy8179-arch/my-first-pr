@@ -1,6 +1,6 @@
 # My First PR
 
-This is a practise repository for learing how to use Git and GitHub.
+This is a practice repository for learning how to use Git and GitHub.
 
 ## What is a Pull Request?
 
